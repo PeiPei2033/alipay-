@@ -1,0 +1,36 @@
+# 真实凭据 / 配置（切勿提交）
+config/alipay_config.php
+config/database.php
+.env
+*.pem
+*.key
+*_private_key*
+*.p12
+*.pfx
+
+# 运行时产物
+storage/
+*.log
+*.zip
+*.csv
+
+# 依赖
+/vendor/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+/node_modules/
+
+# Java
+*.class
+/target/
